@@ -42,9 +42,7 @@ Disfruto trabajar con metodologías ágiles, arquitecturas modernas y procesos a
 <!--START_SECTION:waka-->
 
 ```txt
-Java                344 hrs 5 mins        █████████▓░░░░░░░░░░░░░░░   38.21 %
-JavaScript          219 hrs 49 mins       ██████░░░░░░░░░░░░░░░░░░░   24.41 %
-TypeScript          133 hrs 13 mins       ███▓░░░░░░░░░░░░░░░░░░░░░   14.80 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
