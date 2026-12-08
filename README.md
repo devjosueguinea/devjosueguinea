@@ -91,10 +91,6 @@ Y bases de datos **NoSQL** como:
 
 ## Proyecto destacado
 
-### BFlow Studio
-
-Plataforma SaaS de finanzas personales con arquitectura cloud-native desarrollada utilizando Java, Spring Boot, PostgreSQL, AWS y Docker.
-
 🔗 **Repositorio:** https://github.com/devjosueguinea/devjosueguinea
 
 ## Colaboración
